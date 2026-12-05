@@ -21,7 +21,7 @@
     ]
   },
   "node_modules/vinext/dist/shims/layout-segment-context.js": {
-    "file": "_next/static/chunks/layout-segment-context-D0YAgMic.js",
+    "file": "_next/static/chunks/layout-segment-context-B_o2jGUU.js",
     "name": "layout-segment-context",
     "src": "node_modules/vinext/dist/shims/layout-segment-context.js",
     "isDynamicEntry": true,
@@ -32,7 +32,7 @@
     ]
   },
   "virtual:vinext-app-browser-entry": {
-    "file": "_next/static/chunks/index-BNEuHYWc.js",
+    "file": "_next/static/chunks/index-B4IDIKas.js",
     "name": "index",
     "src": "virtual:vinext-app-browser-entry",
     "isEntry": true,
